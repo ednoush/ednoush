@@ -2,7 +2,7 @@
 
 ```yaml
 apiVersion: career/v1
-kind: Engineer
+kind: Profile
 metadata:
   name: edna-sephora-oule
   namespace: ile-de-france
