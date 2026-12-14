@@ -38,8 +38,8 @@ spec:
 
 | Projet | Ce qu'il montre |
 |---|---|
-| [DevSecOps-pipeline](https://github.com/ednoush/DevSecOps-pipeline) | Chaîne CI/CD sécurisée : SAST, SCA, scan d'image, déploiement sur Kubernetes |
-| [k8s-flask-redis](https://github.com/ednoush/k8s-flask-redis) | Application multi-tiers sur Kubernetes avec moindre privilège et RBAC |
+| [DevSecOps-pipeline](https://github.com/ednoush/DevSecOps-pipeline) | Une chaîne CI/CD sécurisée : SAST, SCA, scan d'image, déploiement sur Kubernetes |
+| [k8s-flask-redis](https://github.com/ednoush/k8s-flask-redis) | Une application multi-tiers sur Kubernetes avec moindre privilège et RBAC |
 | [Portfolio](https://ednoush.github.io/portfolio/) | Mon parcours et mes réalisations |
 
 ## 📡 Contact
