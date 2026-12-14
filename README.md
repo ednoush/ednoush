@@ -14,9 +14,6 @@ spec:
   replicas: 1
   education:
     current: Master of Science Cloud @ Epitech
-  certifications:
-    - name: CKAD
-      status: en-preparation
   skills:
     securite: [Wazuh, ModSecurity, Fail2ban, Active Directory + MFA]
     ci-cd: [Jenkins, SonarQube, OWASP Dependency-Check, Trivy, Harbor, Talisman]
