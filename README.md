@@ -31,7 +31,7 @@ spec:
 [✔] Étape 1  Supervision des services réseaux   Orange Côte d'Ivoire   2022-2023
 [✔] Étape 2  Ingénieure cybersécurité            LOGIPROX               2024-2026
 [▶] Étape 3  Master of Science Cloud             Epitech                Dès février 2027
-[ ] Étape 4  Alternance Cloud / DevOps / DevSecOps / sécurité des infrastructures      👉 et si je commençais l'aventure vous ?
+[ ] Étape 4  Alternance Cloud / DevOps / DevSecOps / sécurité des infrastructures      👉 et si je commençais l'aventure avec vous ?
 ```
 
 ## 📦 Projets déployés
